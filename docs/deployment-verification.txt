@@ -1,0 +1,9 @@
+Temporary deployment: https://zippy-azure-cz7e20z.tmp.now
+
+Chromium: deployed page, case-study dialog, mobile navigation, responsive widths
+1440 / 768 / 390, and resume download passed.
+Firefox: deployed page, case-study dialog, mobile navigation, responsive widths
+1440 / 768 / 390, and resume download passed.
+
+The anonymous deployment expires unless claimed in a Vercel account.
+GitHub repository and custom domain have not been configured.
