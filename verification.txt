@@ -1,0 +1,2 @@
+Chromium: navigation, dialog, resume and responsive widths passed
+Firefox: navigation, dialog, resume and responsive widths passed
